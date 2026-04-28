@@ -1,0 +1,140 @@
+D:\Projects\Feedback System\bin\Debug\net10.0\appsettings.Development.json
+D:\Projects\Feedback System\bin\Debug\net10.0\appsettings.json
+D:\Projects\Feedback System\bin\Debug\net10.0\Feedback System.staticwebassets.runtime.json
+D:\Projects\Feedback System\bin\Debug\net10.0\Feedback System.staticwebassets.endpoints.json
+D:\Projects\Feedback System\bin\Debug\net10.0\Feedback System.exe
+D:\Projects\Feedback System\bin\Debug\net10.0\Feedback System.deps.json
+D:\Projects\Feedback System\bin\Debug\net10.0\Feedback System.runtimeconfig.json
+D:\Projects\Feedback System\bin\Debug\net10.0\Feedback System.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Feedback System.pdb
+D:\Projects\Feedback System\bin\Debug\net10.0\Azure.Core.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Azure.Identity.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\System.ClientModel.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\System.Memory.Data.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\Feedback System\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.csproj.AssemblyReference.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.AssemblyInfoInputs.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.AssemblyInfo.cs
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.csproj.CoreCompileInputs.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.RazorAssemblyInfo.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.RazorAssemblyInfo.cs
+D:\Projects\Feedback System\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Projects\Feedback System\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Projects\Feedback System\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Projects\Feedback System\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Projects\Feedback System\obj\Debug\net10.0\scopedcss\bundle\Feedback System.styles.css
+D:\Projects\Feedback System\obj\Debug\net10.0\scopedcss\projectbundle\Feedback System.bundle.scp.css
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\hmplxf3y6w-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\3hkot7m0qp-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\qxzydbuytl-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\ldop9yxeqb-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\waz1aet72m-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\zpqqimai5u-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\ynqi5pr8f8-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\3uaj95d0z5-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\x7lqmppizf-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\rdgfs27qww-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\gh9edoasfa-{0}-ub07r2b239-ub07r2b239.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\e666mn8w8d-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\qegcwkwoks-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\1k1o2rxqoi-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\tob2buz0vy-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\izhij5jlld-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\aig9ej55yw-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\xrsvip9fmm-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\f7xu2czwqc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\fs40lto7w8-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\ona8bgrecj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\qlnj1v0qcs-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\yur0h5a1w7-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\z7uhs1qnop-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\ob1s0ssjdx-{0}-06098lyss8-06098lyss8.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\gli8eb946y-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\l74qsl4bxl-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\9arxfyfjnh-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\vk38zjzr98-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\6m13y0ejp7-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\bprf6rjikf-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\abu5y686jv-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\xmplhp5l6b-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\53t3jx0cja-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\sgk89i44qt-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\n0njxrcgl6-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\qxmlh46jto-{0}-493y06b0oq-493y06b0oq.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\mu0rwbw0gg-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\3p826uzdba-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\t6numqfole-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\sml272ajcx-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\qxewakqivf-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\pvsx44c13a-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\ylubr4o9e6-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\6s42lgi9p5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\6konekoec5-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\5sfofomo65-{0}-47otxtyo56-47otxtyo56.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\s06xgy66gy-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\y5iwfj1kw9-{0}-356vix0kms-356vix0kms.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\ljmifnt7f0-{0}-83jwlth58m-83jwlth58m.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\p37cnz3x98-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\9643r5xq5j-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\h4dmxv11rr-{0}-ag7o75518u-ag7o75518u.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\rtsptp3buz-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\6msp5le2zp-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\wgx96vyakn-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\tnh6tvjmmr-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\jmgp38itxs-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\jbiop669ll-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\zja7xyloum-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\lg1wrgw89w-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\811ilng5gv-{0}-cuv3lg1tue-cuv3lg1tue.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\u615kjtlzy-{0}-cuv3lg1tue-cuv3lg1tue.gz
+D:\Projects\Feedback System\obj\Debug\net10.0\staticwebassets.build.json
+D:\Projects\Feedback System\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\staticwebassets.development.json
+D:\Projects\Feedback System\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Projects\Feedback System\obj\Debug\net10.0\swae.build.ex.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback.A8C1178A.Up2Date
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.dll
+D:\Projects\Feedback System\obj\Debug\net10.0\refint\Feedback System.dll
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.pdb
+D:\Projects\Feedback System\obj\Debug\net10.0\Feedback System.genruntimeconfig.cache
+D:\Projects\Feedback System\obj\Debug\net10.0\ref\Feedback System.dll
+D:\Projects\Feedback System\obj\Debug\net10.0\compressed\fstgei4d08-{0}-lrz31iol2l-lrz31iol2l.gz

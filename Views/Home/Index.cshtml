@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Feedback System</h1>
+    <p>Collect user feedback, store ratings, and review responses in an admin dashboard.</p>
+
+    <p>
+        <a class="btn btn-primary btn-lg me-2" asp-controller="Feedback" asp-action="Create">Submit Feedback</a>
+        <a class="btn btn-secondary btn-lg" asp-controller="Feedback" asp-action="Index">View Admin Dashboard</a>
+    </p>
+</div>

@@ -1,0 +1,100 @@
+@model Feedback_System.Models.FeedbackDashboardViewModel
+
+@{
+    ViewData["Title"] = "Feedback Summary";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h2>Feedback Summary</h2>
+        <p class="text-muted mb-0">Review overall rating trends and the most recent feedback submissions.</p>
+    </div>
+    <div>
+        <a asp-action="Index" class="btn btn-outline-secondary me-2">Dashboard</a>
+        <a asp-controller="Feedback" asp-action="Create" class="btn btn-primary">Submit Feedback</a>
+    </div>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="card dashboard-card shadow-sm border-0">
+            <div class="card-body">
+                <h6 class="text-uppercase text-muted">Total feedback</h6>
+                <p class="display-6 mb-0">@Model.TotalFeedback</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card dashboard-card shadow-sm border-0">
+            <div class="card-body">
+                <h6 class="text-uppercase text-muted">Average rating</h6>
+                <p class="display-6 mb-0">@(Model.TotalFeedback == 0 ? "N/A" : Model.AverageRating.ToString("0.0"))</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card dashboard-card shadow-sm border-0">
+            <div class="card-body">
+                <h6 class="text-uppercase text-muted">Positive feedback</h6>
+                <p class="display-6 mb-0">@Model.PositiveFeedbackCount</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card dashboard-card shadow-sm border-0">
+            <div class="card-body">
+                <h6 class="text-uppercase text-muted">Low rating</h6>
+                <p class="display-6 mb-0">@Model.NegativeFeedbackCount</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mb-4 shadow-sm border-0">
+    <div class="card-body">
+        <h5 class="card-title">Rating breakdown</h5>
+
+        <div class="mb-3">
+            @for (var rating = 5; rating >= 1; rating--)
+            {
+                var count = Model.RatingCounts.ContainsKey(rating) ? Model.RatingCounts[rating] : 0;
+                var percent = Model.TotalFeedback == 0 ? 0 : (double)count / Model.TotalFeedback * 100;
+                <div class="mb-2">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                        <span>@rating stars</span>
+                        <span class="text-muted">@count</span>
+                    </div>
+                    <div class="progress" style="height: 12px;">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: @percent%" aria-valuenow="@percent" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@if (Model.Feedbacks.Any())
+{
+    <div class="card shadow-sm border-0">
+        <div class="card-body">
+            <h5 class="card-title">Recent feedback</h5>
+            <div class="list-group">
+                @foreach (var item in Model.Feedbacks.Take(5))
+                {
+                    <div class="list-group-item list-group-item-action mb-2 rounded shadow-sm">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <strong>@item.Name</strong>
+                            <span class="badge bg-primary">@item.Rating stars</span>
+                        </div>
+                        <p class="mb-1">@item.Comments</p>
+                        <small class="text-muted">@item.CreatedAt.ToLocalTime().ToString("g")</small>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="alert alert-info">No feedback has been submitted yet.</div>
+}
